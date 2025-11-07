@@ -1,0 +1,39 @@
+
+.font-color{
+    color: #17a2b8;
+}
+
+.bg-main {
+    background-color: #24353f;
+}
+
+.group {
+    box-shadow: -5px 2px 54px -9px rgba(0, 0, 0, 1);
+}
+
+h1 {
+    color: #17a2b8;
+}
+
+.custom-card {
+    max-width: 550px;
+    width: 100%;
+}
+.form-control::placeholder{
+    color: #808080;
+}
+
+.form-control{
+    background-color: transparent !important;
+    color: #ffff !important;
+   
+}
+
+a {
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+
+}

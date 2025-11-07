@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Login System</title>
+    <!-- links -->
+    <link rel="stylesheet" href="./css/bootstrap.min.css">
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body class="bg-main">
+
+    <div class="custom-card p-5 rounded-3 mx-auto group">
+
+        <h1 class="h3 fw-light text-center mb-5 font-color fw-bold" >
+            Smart Login System
+        </h1>
+
+        <form>
+
+            <div class="mb-4">
+                <input type="Name" id="userNameInput" placeholder="Enter your name" class="form-control" required>
+                <p id="usernameAlert" class="mt-1 mb-0 d-none text-danger">*Please insert at least 3 characters starting with
+                    uppercase</p>
+            </div>
+
+            <div class="mb-4">
+                <input type="email" id="userEmailInput" placeholder="Enter your email" class="form-control" required>
+                <p id="userEmailAlert" class="mt-1 mb-0 d-none text-danger">*name@example.com</p>
+            </div>
+
+            <div class="mb-5">
+                <input type="password" id="userPasswordInput" placeholder="Enter your password" class="form-control"
+                    required>
+                <p id="userPasswordAlert" class="mt-1 mb-0 d-none text-danger">*Your Password must include at least 8 characters numbers and letters</p>
+
+            </div>
+
+            <p class="text-success text-center mb-0  d-none" id="confMsg">Success</p>
+            <p id="accountexistMsg" class=" text-danger d-none mb-0">This account is already exist</p>
+            <p class="text-center text-danger d-none " id="faildMsg">Faild. Try again</p>
+
+          <a href="" onclick="return signUp()"  class="btn btn-outline-info w-100 py-2 mb-4 fw-semibold text-decoration-none">
+                Sign Up</a>
+        </form>
+
+        <p class="text-center text-white small">
+            Don't have an account?
+            <a href="index.html" class=" text-white">Sign in</a>
+        </p>
+
+    </div>
+
+
+
+
+    <script src="./js/bootstrap.bundle.min.js"></script>
+    <script src="./js/index.js"></script>
+</body>
+
+</html>

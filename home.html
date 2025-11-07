@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome page</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body class="bg-main" onload="displayWelcomeUser()">
+
+
+    <nav class="navbar group navbar-expand-lg bg-main">
+        <div class="container d-flex justify-content-between ">
+            <a class="navbar-brand text-white " href="#">SMART LOGIN
+            </a>
+            
+            <div class="collapse navbar-collapse flex-grow-0" id="navbarSupportedContent">
+              <a href="index.html" class="btn btn-outline-success text-decoration-none " onclick="Logout()">Logout</a>
+            </div>
+        </div>
+    </nav>
+
+    <section class="main-content group container text-center d-flex align-items-center my-5">
+        <h1 id="userName" class="m-auto p-5  w-75">Welcome</h1>
+    </section>
+
+
+
+    <script src="./js/bootstrap.bundle.min.js"></script>
+    <script src="./js/index.js"></script>
+</body>
+
+</html>
